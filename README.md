@@ -1,2 +1,2 @@
 # Asset-Management-System
-It is a asset management system using React and Python Django.
+It is a asset management system using Python Django.
